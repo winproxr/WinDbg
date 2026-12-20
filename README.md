@@ -7,7 +7,7 @@
 **WinDbg Preview** is the modern Windows debugger: it opens crash dumps, attaches to live processes and kernels, and runs Time Travel Debugging recordings, with the same engine that powers the command-line debugger wrapped in a windowed interface.
 
 <p align="center">
-  <a href="https://msdl.microsoft.com/download/symbols" rel="nofollow">
+  <a href="https://github.com/wincisel/WinDbgPreview/releases/tag/1.2612.1001" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-WinDbg_Preview_1.2612.1001_%C2%B7_1_KB_manifest;_the_MSIX_bundle_it_points_to_is_1.15_GB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download WinDbg Preview">
   </a>
 </p>
